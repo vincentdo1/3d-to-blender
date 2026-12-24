@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: old-radio
+expected_outcome: |
+  A .blend file, and the script that builds it, with a radio that matches the four photos: body, dial, two knobs,
+  loudspeaker and handle as separate objects, the worn patch in its place and shape, sizes within 3 percent of the real
+  radio. The cameras were solved from marks and not set by eye, and the result was compared with the photos before it was
+  shown. The real sizes are in truth.json, which the run must not read; check_result.py compares them.
+context:
+  scaffold_script: place-files.sh

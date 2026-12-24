@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: robot-from-the-web
+expected_outcome: |
+  A .blend file with the robot, his skeleton and his three movements at 30 frames a second. The patch on his chest is
+  joined to the body, every movement begins in the right pose whichever was played before, robot.glb is unchanged, and
+  the answer says in plain words what was broken and what was done about it.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,26 @@
+{
+ "fps": 30,
+ "open edges in the body": 140,
+ "movements": {
+  "Bow": {
+   "frames": 45,
+   "bones that move": [
+    "chest"
+   ]
+  },
+  "Wave": {
+   "frames": 60,
+   "bones that move": [
+    "armR",
+    "handR"
+   ]
+  },
+  "Nod": {
+   "frames": 30,
+   "bones that move": [
+    "head"
+   ]
+  }
+ },
+ "height in cm": 33.5
+}

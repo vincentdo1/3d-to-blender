@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# .blend files are quick to make again and can pass GitHub's limit of 100 MB
+*.blend
+*.blend1
+# where a photo was taken from, and photos themselves, belong to the project that uses the skill
+/match.json
+/cameras.json
+/outlines.json
